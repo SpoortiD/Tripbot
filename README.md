@@ -40,12 +40,5 @@ TripBot is an AI-powered travel planning application that helps users create per
 
 4. Open the local URL displayed in the terminal. Go to **Frontend Settings**, enter your Google Gemini API Key and SerpAPI Key, and save them to configure AI travel assistance and flight search.
 
-## Future Enhancements
-
-- Hotel recommendations and booking.
-- Weather information for destinations.
-- Improved flight search.
-- More personalized travel planning.
-
 **Project Type:** AI-Powered Web Application
 **Domain:** Travel and Tourism
