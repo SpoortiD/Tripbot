@@ -1,4 +1,4 @@
-# TripBot – AI-Powered Travel Planning and Recommendation System
+# TripBot – AI-Based Travel Guide and Booking Assistant
 
 ## Project Overview
 
