@@ -1,69 +1,51 @@
-# Welcome to your Lovable project
+# TripBot – AI-Powered Travel Planning and Recommendation System
 
-## Project info
+## Project Overview
 
-**URL**: https://lovable.dev/projects/40cee917-e05a-4a2b-afde-113ff710ac5b
+TripBot is an AI-powered travel planning application that helps users create personalized travel plans, explore destinations, get travel recommendations, Assistant Chat and search for flight information.
 
-## How can I edit this code?
+## Key Features
 
-There are several ways of editing your application.
+- AI-powered travel plan generation.
+- Personalized travel recommendations.
+- AI Travel Assistant Chat.
+- Destination exploration.
+- Flight information search.
+- Frontend settings to configure API keys.
 
-**Use Lovable**
+## Technologies Used
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/40cee917-e05a-4a2b-afde-113ff710ac5b) and start prompting.
+- **Frontend:** React, TypeScript, Vite
+- **Styling:** CSS
+- **AI Integration:** Google Gemini API (model: "gemini-3.5-flash-lite")
+- **Flight Search:** SerpAPI
 
-Changes made via Lovable will be committed automatically to this repo.
+## Installation and Setup
 
-**Use your preferred IDE**
+1. Create a `.env` file in the project root and add the required environment variables, if your project uses them:
+   ```env
+   VITE_GEMINI_API_KEY=your_gemini_api_key
+   VITE_SERPAPI_KEY=your_serpapi_key
+   ```
+   
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+3. Start the application:
+   ```bash
+   npm run dev
+   ```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+4. Open the local URL displayed in the terminal. Go to **Frontend Settings**, enter your Google Gemini API Key and SerpAPI Key, and save them to configure AI travel assistance and flight search.
 
-Follow these steps:
+## Future Enhancements
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- Hotel recommendations and booking.
+- Weather information for destinations.
+- Improved flight search.
+- More personalized travel planning.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with .
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/40cee917-e05a-4a2b-afde-113ff710ac5b) and click on Share -> Publish.
-
-## I want to use a custom domain - is that possible?
-
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.lovable.dev/tips-tricks/custom-domain/)
+**Project Type:** AI-Powered Web Application
+**Domain:** Travel and Tourism
